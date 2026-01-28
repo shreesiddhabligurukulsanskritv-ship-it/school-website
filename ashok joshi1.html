@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>श्री सिद्धबली गुरुकुल</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family: 'Segoe UI', Arial;
+    background:#fffaf0;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(to right,#ff9800,#e65100);
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+/* NAVBAR */
+nav{
+    background:#3e2723;
+    padding:12px;
+    text-align:center;
+}
+nav a{
+    color:#fff;
+    margin:0 18px;
+    text-decoration:none;
+    font-weight:600;
+}
+nav a:hover{
+    color:#ffcc80;
+}
+
+/* HERO */
+.hero{
+    height:320px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),
+               url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f") center/cover;
+    color:white;
+    text-align:center;
+}
+.hero h2{
+    font-size:36px;
+    margin-bottom:15px;
+}
+.shlok{
+    font-size:24px;
+    font-weight:bold;
+    animation:fade 3s infinite;
+}
+
+/* SECTIONS */
+.section{
+    padding:50px 20px;
+    text-align:center;
+}
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+.card{
+    background:white;
+    width:260px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+    transition:transform .3s;
+}
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* FOOTER */
+footer{
+    background:#3e2723;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* ANIMATION */
+@keyframes fade{
+    0%{opacity:0;}
+    50%{opacity:1;}
+    100%{opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>श्री सिद्धबली गुरुकुल संस्कृत विद्यालय</h1>
+<p>संस्कृतस्य प्रचारः प्रसारश्च</p>
+</header>
+
+<nav>
+<a href="index.html">होम</a>
+<a href="about.html">हमारे बारे में</a>
+<a href="gallery.html">गैलरी</a>
+<a href="contact.html">संपर्क</a>
+</nav>
+
+<div class="hero">
+<h2>विद्या का मंदिर</h2>
+<div class="shlok" id="shlokText">विद्या ददाति विनयम्</div>
+</div>
+
+<div class="section">
+<h2>हमारे विभाग</h2>
+<div class="cards">
+    <div class="card">
+        <h3>संस्कृत</h3>
+        <p>व्याकरण, श्लोक, संवाद</p>
+    </div>
+    <div class="card">
+        <h3>वेद</h3>
+        <p>ऋग्वेद, यजुर्वेद</p>
+    </div>
+    <div class="card">
+        <h3>योग</h3>
+        <p>प्राणायाम, ध्यान</p>
+    </div>
+</div>
+</div>
+
+<footer>
+© 2026 श्री सिद्धबली गुरुकुल संस्कृत विद्यालय
+</footer>
+
+<script>
+const shloks=[
+ "विद्या ददाति विनयम्",
+ "सत्यमेव जयते",
+ "न हि ज्ञानेन सदृशं पवित्रमिह विद्यते",
+ "गुरुर्ब्रह्मा गुरुर्विष्णुः"
+];
+let i=0;
+setInterval(()=>{
+ document.getElementById("shlokText").innerText=shloks[i];
+ i=(i+1)%shloks.length;
+},3000);
+</script><meta charset="UTF-8">
+<title>About</title>
+<style>
+body{font-family:Arial;background:#fffaf0;text-align:center;}
+nav{background:#3e2723;padding:12px;}
+nav a{color:white;margin:15px;text-decoration:none;}
+section{padding:40px;}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<h1>हमारे बारे में</h1>
+<p>
+हमारे यहाँ निशुल्क शिक्षा के साथ-साथ बच्चों के रहने खाने की व्यवस्था भी निशुल्क रूप से है
+</p>
+</section>
+<nav>
+<a href="index.html">Home</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+<h1>संपर्क करें</h1>
+<p><b>Email:</b> shreesiddhabligurukulsanskritv@gmail.com</p>
+</section>
+</body>
+</html>
